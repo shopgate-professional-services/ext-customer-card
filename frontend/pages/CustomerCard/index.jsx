@@ -287,8 +287,10 @@ const CustomerCard = () => {
           <section className={cx(classes.card, 'engage__customer__card')} aria-labelledby="customer-card-title">
             {logo && <img className={classes.logo} src={logo} alt={appConfig.shopName || ''} />}
             <h1 id="customer-card-title" className={classes.headline}>{textHeadline}</h1>
+            {/* Merchant HTML; placeholders insert escaped customer values. */}
             <div
               className={classes.textAbove}
+              // eslint-disable-next-line react/no-danger
               dangerouslySetInnerHTML={{ __html: replacePlaceholders(textAboveCode, userData) }}
             />
             {useQrCodeMode ? (
@@ -316,8 +318,10 @@ const CustomerCard = () => {
                 </div>
               )
             )}
+            {/* Merchant HTML; placeholders insert escaped customer values. */}
             <div
               className={classes.textBelow}
+              // eslint-disable-next-line react/no-danger
               dangerouslySetInnerHTML={{ __html: replacePlaceholders(textBelowCode, userData) }}
             />
             {showShine && <div className={classes.shine} aria-hidden />}

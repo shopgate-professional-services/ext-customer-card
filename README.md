@@ -9,11 +9,15 @@ The card is only available for logged-in customers. Guests and customers without
 
 ## Requirements
 
-PWA 7.35.0 or newer, the first version with a configurable tab bar. Until 7.35.0 is released, the extension declares `@shopgate/engage` `>=7.35.0-alpha.3`; with the release the range moves to `>=7.35.0` and the `@shopgate` dev dependencies to `^7.35.0`, with a fresh lockfile.
+PWA 7.35.0 or newer, the first version with a configurable tab bar and extension actions for the header buttons. Until 7.35.0 is released, the extension declares `@shopgate/engage` `>=7.35.0-beta.6`; with the release the range moves to `>=7.35.0` and the `@shopgate` dev dependencies to `^7.35.0`, with a fresh lockfile.
 
 ## Tab bar
 
 The extension registers the navigation action `@shopgate-project/customer-card/card`. It never adds itself to the tab bar: merchants add "Customer card" ("Kundenkarte" in a German admin) to the tab bar items in the Theme Config of the admin. Only the iOS theme has the configurable tab bar. The tab shows `textMenuEntry` as plain text and the icon `@shopgate-project/customer-card/card`. Menu entries that show an icon use the same one. Merchants replace it in the icon library of the admin; by default it is a card. It opens the customer card, where the tab bar stays hidden.
+
+## Header buttons
+
+Merchants can also put the customer card on one of the three header buttons of the iOS theme: in the Theme Config, the action list of a header button offers "Customer card" under the extension's heading. It is a separate navigation action, `@shopgate-project/customer-card/card-header`, because the header button hides on the customer card page while the tab stays. The button shows the same icon `@shopgate-project/customer-card/card` unless the merchant picks another one, and screen readers announce `textMenuEntry`. Tab and header button can be used at the same time.
 
 > **Upgrading from 2.x:** version 2 added its tab after Cart by itself. After the update to version 3, the tab is missing until the merchant adds "Customer card" to the tab bar items in the admin and publishes. The admin offers the item once the shop's app runs version 3. The setting `iconSvgContent` is gone; a custom icon is now configured in the admin.
 

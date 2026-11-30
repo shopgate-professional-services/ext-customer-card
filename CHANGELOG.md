@@ -4,7 +4,7 @@
 
 ### BREAKING
 
-- Requires PWA 7.35.0 or newer (`@shopgate/engage >=7.35.0-alpha.3` until 7.35.0 is released; then the
+- Requires PWA 7.35.0 or newer (`@shopgate/engage >=7.35.0-beta.6` until 7.35.0 is released; then the
   range moves to `>=7.35.0`).
 - The customer card no longer adds itself to the tab bar. It is a tab bar item that merchants add in
   the Theme Config of the admin ("Customer card" / "Kundenkarte"). After the update, the tab is
@@ -12,6 +12,12 @@
   app runs this version ([CURB-6408](https://jira.shopgate.guru/browse/CURB-6408)).
 - Removed the configuration key `showTabBarEntry`. Merchants show or hide the tab in the admin.
 - Removed the configuration key `iconSvgContent`. A custom icon is now configured in the admin.
+
+### Added
+
+- Merchants can put the customer card on a header button of the iOS theme. The action list of the
+  header buttons in the Theme Config offers "Customer card" with the extension's icon (navigation
+  action `@shopgate-project/customer-card/card-header`). The button hides on the customer card page.
 
 ### Changed
 

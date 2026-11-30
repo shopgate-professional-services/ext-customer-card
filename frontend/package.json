@@ -11,12 +11,12 @@
     "coverage:watch": "jest --coverage --watch"
   },
   "peerDependencies": {
-    "@shopgate/engage": ">=7.35.0-alpha.3"
+    "@shopgate/engage": ">=7.35.0-beta.6"
   },
   "devDependencies": {
-    "@shopgate/engage": "^7.35.0-alpha.3",
-    "@shopgate/eslint-config": "^7.35.0-alpha.3",
-    "@shopgate/pwa-unit-test": "^7.35.0-alpha.3",
+    "@shopgate/engage": "^7.35.0-beta.6",
+    "@shopgate/eslint-config": "^7.35.0-beta.6",
+    "@shopgate/pwa-unit-test": "^7.35.0-beta.6",
     "eslint": "^8.57.1",
     "jest": "^29.7.0",
     "prop-types": "~15.8.1",
