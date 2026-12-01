@@ -16,8 +16,8 @@
 ### Added
 
 - Merchants can put the customer card on a header button of the iOS theme. The action list of the
-  header buttons in the Theme Config offers "Customer card" with the extension's icon (navigation
-  action `@shopgate-project/customer-card/card-header`). The button hides on the customer card page.
+  header buttons in the Theme Config offers "Customer card" with the extension's icon. On the customer
+  card page the button stays visible, and tapping it does nothing.
 
 ### Changed
 

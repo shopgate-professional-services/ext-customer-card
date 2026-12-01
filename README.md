@@ -17,7 +17,7 @@ The extension registers the navigation action `@shopgate-project/customer-card/c
 
 ## Header buttons
 
-Merchants can also put the customer card on one of the three header buttons of the iOS theme: in the Theme Config, the action list of a header button offers "Customer card" under the extension's heading. It is a separate navigation action, `@shopgate-project/customer-card/card-header`, because the header button hides on the customer card page while the tab stays. The button shows the same icon `@shopgate-project/customer-card/card` unless the merchant picks another one, and screen readers announce `textMenuEntry`. Tab and header button can be used at the same time.
+Merchants can also put the customer card on one of the three header buttons of the iOS theme: in the Theme Config, the action list of a header button offers "Customer card" under the extension's heading. The button shows the same icon `@shopgate-project/customer-card/card` unless the merchant picks another one, and screen readers announce `textMenuEntry`. Tab and header button can be used at the same time. On the customer card page the button stays visible, and tapping it does nothing.
 
 > **Upgrading from 2.x:** version 2 added its tab after Cart by itself. After the update to version 3, the tab is missing until the merchant adds "Customer card" to the tab bar items in the admin and publishes. The admin offers the item once the shop's app runs version 3. The setting `iconSvgContent` is gone; a custom icon is now configured in the admin.
 
