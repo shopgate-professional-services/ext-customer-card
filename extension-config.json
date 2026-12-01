@@ -58,7 +58,7 @@
       "default": "Customer Card",
       "params": {
         "type": "string",
-        "label": "Text of the customer card in the tab bar and the menu, and title of its page."
+        "label": "Text of the customer card in the tab bar and the menu, name of its header button for screen readers, and title of its page."
       }
     },
     "textHeadline": {
