@@ -9,7 +9,7 @@ The card is only available for logged-in customers. Guests and customers without
 
 ## Requirements
 
-PWA 7.35.0 or newer, the first version with a configurable tab bar and extension actions for the header buttons. Until 7.35.0 is released, the extension declares `@shopgate/engage` `>=7.35.0-beta.6`; with the release the range moves to `>=7.35.0` and the `@shopgate` dev dependencies to `^7.35.0`, with a fresh lockfile.
+PWA 7.35.0 or newer, the first version with a configurable tab bar and extension actions for the header buttons.
 
 ## Tab bar
 
